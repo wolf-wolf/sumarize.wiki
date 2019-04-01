@@ -8,3 +8,4 @@ axios的nuxt module：https://axios.nuxtjs.org/
 
 UI框架：https://element.eleme.io/#/zh-CN/component/input
 
+PM2进程管理器：https://pm2.io/doc/zh/runtime/quick-start/
